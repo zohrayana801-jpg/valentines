@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Proposal for Mr. Sultan</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px 50px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-10px); }
+    }
+
+    h1 {
+        color: #e91e63;
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        color: #333;
+        margin-bottom: 20px;
+        font-weight: normal;
+    }
+
+    p {
+        color: #555;
+        font-size: 18px;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 12px 30px;
+        border-radius: 30px;
+        border: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .yes {
+        background: #e91e63;
+        color: white;
+    }
+
+    .yes:hover {
+        transform: scale(1.1);
+        background: #d81b60;
+    }
+
+    .no {
+        background: #ccc;
+        position: relative;
+    }
+
+    .message {
+        margin-top: 30px;
+        font-size: 22px;
+        color: #e91e63;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Mr. Sultan 💖</h1>
+    <p> My Dearest Nishat,
+
+From the very first moment I saw you, I felt something I couldn’t explain. I watched you, laughed with you, and shared moments that became memories I’ll never forget. With every word, every smile, and every little thing you do, you’ve filled my life with a happiness I didn’t even know was possible.
+
+You’ve shown me love in a way that feels safe, exciting, and real all at once. I cherish how deeply you care, how gently you listen, and how perfectly you fit into the story of my life. Every day with you makes me want to be better, to love harder, and to dream bigger.
+
+So here I am, with my heart completely open, asking you something that’s been growing inside me since the day we met:
+
+Will you marry me, Mr. Sultan ?
+Will you let me be your partner in all the adventures, laughter, quiet moments, and challenges that life will bring? Will you let me love you endlessly, just as I know you will love me?
+I want us to write our story together, page by page, hand in hand, heart to heart, forever.
+Since you came into my life, every day has been brighter and every moment more special.  
+       You make me smile like never before, and my heart feels at home with you.  
+       Being with you is the happiest chapter of my life, and I never want it to end. Will you please marry me ?</p>
+    <h2>Will you marry me?</h2>
+
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">YES</button>
+        <button class="no" onmouseover="moveNo()">NO</button>
+    </div>
+
+    <div class="message" id="message">
+        💍 She said YES!  
+        <br>Forever starts now ❤️
+    </div>
+</div>
+
+<script>
+    function moveNo() {
+        const noBtn = document.querySelector('.no');
+        const x = Math.random() * 300 - 150;
+        const y = Math.random() * 200 - 100;
+        noBtn.style.transform = translate(${x}px, ${y}px);
+    }
+
+    function sayYes() {
+        document.getElementById('message').style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
